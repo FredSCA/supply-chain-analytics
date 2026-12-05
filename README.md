@@ -19,3 +19,15 @@ Repositorio central de proyectos y soluciones analíticas aplicadas a la cadena 
 * **Descripción:** Desarrollo de un modelo predictivo (Random Forest) para estimar si un despacho será de gran o pequeño volumen, optimizando la planificación de transportes y la gestión de recursos logísticos.
 * **Tecnologías:** Python, Scikit-Learn, Pandas, NumPy, Seaborn.
 * 👉 [Ver módulo](./02_machine_learning/)
+
+### Módulo 3: IA Generativa (Reportes Automáticos)
+
+* **Descripción:** Integración de Modelos de Lenguaje Grande (LLMs) para automatizar la creación de reportes ejecutivos a partir de los hallazgos de datos, facilitando la toma de decisiones gerenciales.
+* **Tecnologías:** Python, Google Gemini API, python-dotenv, Jupyter Notebook.
+* 👉 [Ver módulo](./03_llm_reports/)
+
+### Módulo 4: Gestión de Inventarios MRO
+
+* **Descripción:** Diseño de una política óptima de inventario para repuestos críticos, utilizando clasificación VED, ABC-XYZ, análisis de confiabilidad (Weibull) y simulación de Monte Carlo.
+* **Tecnologías:** Python, Pandas, SciPy, Simulación de Monte Carlo, Seaborn.
+* 👉 [Ver módulo](./04_mro_inventory/)

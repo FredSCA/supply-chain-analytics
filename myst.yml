@@ -6,6 +6,9 @@ project:
   toc:
     - file: intro.md
     - file: 01_data_explorer/01_exploratory_analysis.ipynb
+    - file: 02_machine_learning/01_delay_prediction.ipynb
+    - file: 03_llm_reports/01_generate_report.ipynb
+    - file: 04_mro_inventory/Gestion_Materiales_MRO.ipynb
 site:
   template: book-theme
   title: Supply Chain Analytics
